@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERLINE — the open-hand card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="rail">
+    <div>
+      <h1>EMBERLINE</h1>
+      <p class="hook">She plays face-up. Read her hand, counter her lane, flip the tide.</p>
+    </div>
+    <div class="lifebox">
+      <div class="who"><span>VESPER · OPEN HAND</span><b id="foe-life">26</b></div>
+      <div class="lifebar" id="foe-bar"><i style="width:80%"></i></div>
+      <div class="sub"><span>life</span><span class="ember" id="foe-ember">◆ 3 ember</span></div>
+    </div>
+    <div id="intent"><b>VESPER WAITS.</b> Her hand is face-up. Read it.</div>
+    <div class="lifebox">
+      <div class="who"><span>YOU</span><b id="player-life">26</b></div>
+      <div class="lifebar" id="player-bar"><i style="width:80%"></i></div>
+      <div class="sub"><span id="round-label">Round 1</span><span class="ember" id="player-ember">◆ 3 ember</span></div>
+    </div>
+    <div id="log"></div>
+    <div class="railbtns">
+      <button id="burn-btn" disabled>Burn +2◆ (B)</button>
+      <button id="mute-btn">Mute (M)</button>
+      <button id="new-btn">New (N)</button>
+    </div>
+    <p class="keys"><b>1–7</b> pick card · <b>Q W E</b> play to Hearth / Channel / Grove<br>
+    <b>B</b> burn for ember · <b>Space</b> hold · <b>N</b> new duel · <b>M</b> mute</p>
+  </aside>
+
+  <main id="table">
+    <div class="handlabel">Vesper's hand <span class="turndot" id="foe-turn">— hand face-up, always</span></div>
+    <div id="foe-hand"></div>
+    <div id="lanes"></div>
+    <div class="handlabel">Your hand <span class="turndot" id="player-turn"></span></div>
+    <div id="player-hand"></div>
+    <div id="overlay-host"></div>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
